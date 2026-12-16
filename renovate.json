@@ -1,0 +1,19 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>edithatogo/renovate-config"
+  ],
+  "pre-commit": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "Qualify external pre-commit hook updates before merging",
+      "matchManagers": [
+        "pre-commit"
+      ],
+      "automerge": false,
+      "platformAutomerge": false
+    }
+  ]
+}
