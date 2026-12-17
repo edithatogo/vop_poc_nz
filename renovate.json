@@ -14,6 +14,14 @@
       ],
       "automerge": false,
       "platformAutomerge": false
+    },
+    {
+      "description": "Qualify GitHub Actions updates with repository evidence before merging",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "automerge": false,
+      "platformAutomerge": false
     }
   ]
 }
