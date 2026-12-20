@@ -1,28 +1,35 @@
-# Value of Perspective — New Zealand Proof of Concept
+# Value of Perspective and Value of Heterogeneity — New Zealand Proof of Concept
 
 [![Tests](https://github.com/edithatogo/vop_poc_nz/actions/workflows/ci.yml/badge.svg)](https://github.com/edithatogo/vop_poc_nz/actions/workflows/ci.yml)
 [![Documentation](https://github.com/edithatogo/vop_poc_nz/actions/workflows/docs.yml/badge.svg)](https://edithatogo.github.io/vop_poc_nz/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 
-**This repository is a proof of concept and research application, not a second general-purpose health-economic library.** It demonstrates perspective-dependent decisions, distributional cost-effectiveness and uncertainty using New Zealand scenarios.
+**This repository is a proof of concept and research application, not a second general-purpose health-economic library.** It demonstrates **value of perspective (VOP)** and **value of heterogeneity (VOH)**, distributional cost-effectiveness and uncertainty in health-economic decisions using Aotearoa New Zealand case studies and explicit illustrative examples. It owns case construction, evidence, interpretation and teaching. Reusable operational methods belong in [Voiage](https://github.com/edithatogo/voiage) after independent verification and qualified consumer migration.
 
-Reusable decision, perspective, equity and value-of-information capabilities belong in [Voiage](https://github.com/edithatogo/voiage) after independent verification and qualified consumer migration. NZ datasets, clinical/institutional assumptions, case studies and interpretation remain here. The current code has not all been migrated; this ownership statement is not a claim of native execution, numerical certification or production readiness.
+## Purpose and upstream responsibilities
 
-See the [provider-promotion plan](conductor/vop-provider-promotion-20261108.md), [Conductor tracks](conductor/tracks.md) and [canonical manifest](conductor/manifest.json). Historical method IDs, outputs and acceptance limitations remain versioned.
+Perspective asks how the chosen accounting or evaluative viewpoint changes a decision and its consequences. Heterogeneity asks how decisions and their value change when prespecified population groups can receive different strategies. Neither question requires strategic interaction between players; add a game model only when the case actually calls for one.
 
-## Scope and ecosystem
-
-The proof of concept includes CEA/Markov examples, distributional analysis, VOI, sensitivity analysis, budget-impact projections and reporting. Each capability retains its own scientific and implementation acceptance requirements; a catalogue entry or passing smoke test does not establish validity for every use.
-
-| Concern | Owner and boundary |
-|---|---|
-| Generic decision, perspective, equity and VOI methods | Voiage; promote one verified provider slice at a time. |
-| NZ evidence, scenarios and application interpretation | This proof of concept. |
+| Responsibility | Owner and integration rule |
+| --- | --- |
+| Application cases, NZ data/provenance, assumptions, valuation choices, figures and interpretation | This repository. Keep the perspective, subgroup, strategy and uncertainty-draw identities explicit. |
+| Reusable decision, perspective, heterogeneity, equity and information-value calculations | Voiage public, versioned methods and contracts; promote one verified provider slice at a time and consume accepted versions here. |
 | Innovation adoption, competition, substitution and hype effects | Innovate, when a qualified application use requires it. |
-| Generic simulation time/state/resources/RNG/replay | Kairos; no duplicate simulation engine. |
-| General game algorithms | Paignia, the working name of the capability incubated in `new-drug-reimbursement-game`; extraction/publication pending. |
+| Generic game representations and supported solvers, when a case needs them | [Paignia](https://github.com/edithatogo/paignia) (working name of the capability incubated in `new-drug-reimbursement-game`; extraction/publication pending); [UOGTO](https://github.com/edithatogo/UOGTO) owns canonical game semantics. A Shapley-labelled proposal or an application formula is not by itself a qualified generic implementation. |
+| Generic simulation time/state/resources/RNG/replay, when required | Optional [Kairos](https://github.com/edithatogo/kairos) integration; no duplicate simulation engine and not a prerequisite for ordinary VOP/VOH examples. |
+
+Current Voiage source references are
+[`value_of_perspective`](https://github.com/edithatogo/voiage/blob/11a2bc8685f71c2ff351def742d439c28373cd46/voiage/methods/perspective.py)
+and [`value_of_heterogeneity`](https://github.com/edithatogo/voiage/blob/11a2bc8685f71c2ff351def742d439c28373cd46/voiage/methods/heterogeneity.py).
+These identify provider APIs; they do not certify that this application already uses those exact installed artifacts. The current code has not all been migrated; this ownership statement is not a claim of native execution, numerical certification or production readiness. Existing local calculations remain application/reference surfaces until a pinned, independently checked migration is recorded under [C09](conductor/tracks/C09_cross_repo_boundaries_and_adapters.md).
 
 These boundaries introduce no automatic new dependencies. A prescription count, adoption trajectory or strategic payoff requires an explicit valuation/perspective mapping before VOI analysis. Joint uncertainty and draw identity must be preserved.
+
+The [product boundary](conductor/product.md), [provider-promotion plan](conductor/vop-provider-promotion-20261108.md), [Conductor tracks](conductor/tracks.md) and [canonical Conductor registry](conductor/manifest.json) govern this work. Historical method IDs, outputs and acceptance limitations remain versioned; the clarification changes no implementation or qualification status.
+
+## Scope
+
+The proof of concept combines CEA/Markov examples, distributional analysis, VOI, sensitivity analysis, budget-impact projections and reporting to demonstrate perspective and subgroup questions. Their individual methods and current evidence must be inspected before reusing results; a catalogue entry or passing smoke test does not establish validity for every use.
 
 ## Architecture
 
@@ -101,7 +108,7 @@ pytest --cov=src --cov-report=html
 pytest tests/test_dcea_equity_smoke.py
 ```
 
-Use exact-commit CI and Conductor receipts for current test results. The former README's historical `64/64` claim is not a current-suite certification. Provider promotion additionally needs independent numerical fixtures, invalid-input tests, actual native dispatch, dependency/artefact identity and installed-consumer evidence. Existing scientific, hosted, parity, release and external-publication gates remain separate.
+Use exact-commit CI and Conductor receipts for current test results. The former README's historical `64/64` claim is not a current-suite certification for the current source or provider versions; record the commands, revision and observed results for each change. Provider promotion additionally needs independent numerical fixtures, invalid-input tests, actual native dispatch, dependency/artefact identity and installed-consumer evidence. Existing scientific, hosted, parity, release and external-publication gates remain separate.
 
 ## Methodological references
 
@@ -135,4 +142,16 @@ Retained citation for the historical proof-of-concept release; use the appropria
 }
 ```
 
-For questions or issues, open a GitHub issue. Developed as an open research proof of concept for Aotearoa New Zealand health-economic analysis.
+## Contact
+
+For questions or issues, please open a GitHub issue.
+
+## Acknowledgments
+
+- Inspired by ISPOR guidelines for health economic evaluation
+- Developed as an open research proof of concept for Aotearoa New Zealand health-economic analysis
+- Thanks to reviewers whose feedback improved this implementation
+
+## Security
+
+Follow the [security policy](https://github.com/edithatogo/.github/blob/main/SECURITY.md) to report vulnerabilities privately. Keep credentials and sensitive data out of public issues and pull requests.
