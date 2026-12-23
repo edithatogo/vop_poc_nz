@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.14"}
+        with: {python-version: "3.15"}
       - name: Validate contract schema and manuscript surfaces
         run: |
           python -m json.tool conductor/paper_update/submission_contract.json >/dev/null
