@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "vop_poc_nz"
 dynamic = ["version"]
-requires-python = ">=3.12,<3.15"
+requires-python = ">=3.15,<3.16"
 description = "Distributional cost-effectiveness analysis framework for Aotearoa New Zealand"
 readme = "README.md"
 authors = [{name = "Research Team"}]
@@ -61,13 +61,13 @@ dev = [
     "build>=1.5.0,<2",
     "twine>=7.0.0,<8",
 ]
-reporting = ["great-tables>=0.22.0,<0.23"]
+reporting = ["great-tables>=0.24,<0.25"]
 experimental = [
     "duckdb>=1.5.4,<2",
     "orjson>=3.11.9,<4",
     "msgspec>=0.21.1,<1",
-    "jax>=0.11.0,<0.12",
-    "numpyro>=0.21.0,<0.22",
+    "jax>=0.12.2,<0.13",
+    "numpyro>=0.22,<0.23",
 ]
 
 [project.urls]
