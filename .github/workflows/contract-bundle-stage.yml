@@ -19,8 +19,6 @@ concurrency:
   group: contract-bundle-private-draft-${{ inputs.release_tag }}
   cancel-in-progress: false
 
-env:
-
 jobs:
   stage:
     name: Build content-addressed standalone bundle

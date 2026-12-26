@@ -12,8 +12,6 @@ permissions:
   contents: read
   issues: read
 
-env:
-
 jobs:
   capture:
     name: Capture untrusted read-only candidate

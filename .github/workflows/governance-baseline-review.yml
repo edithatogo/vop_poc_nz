@@ -23,8 +23,6 @@ permissions:
   contents: read
   actions: read
 
-env:
-
 jobs:
   promote-reviewed-artifact:
     name: Promote reviewed candidate to an uncommitted baseline artifact

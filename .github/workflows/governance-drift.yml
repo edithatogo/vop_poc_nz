@@ -9,8 +9,6 @@ permissions:
   contents: read
   issues: read
 
-env:
-
 jobs:
   read-only-drift:
     name: Read-only issue and Project drift

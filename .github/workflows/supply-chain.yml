@@ -9,8 +9,6 @@ on:
 permissions:
   contents: read
 
-env:
-
 jobs:
   evidence:
     runs-on: ubuntu-latest
