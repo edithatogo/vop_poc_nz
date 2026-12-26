@@ -11,6 +11,7 @@ permissions:
   contents: read
 
 env:
+  PYO3_USE_ABI3_FORWARD_COMPATIBILITY: "1"
   C15_SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
   UV_FROZEN: "1"
 

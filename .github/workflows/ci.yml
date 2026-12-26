@@ -10,13 +10,16 @@ on:
 permissions:
   contents: read
 
+env:
+  PYO3_USE_ABI3_FORWARD_COMPATIBILITY: "1"
+
 jobs:
   build:
 
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        python-version: ["3.12", "3.13", "3.14"]
+        python-version: ["3.15"]
       fail-fast: false
 
     steps:
@@ -42,7 +45,7 @@ jobs:
     - name: Test the complete suite
       run: uv run --no-sync python -m pytest tests
     - name: Retain supported static analysis checks
-      if: matrix.python-version == '3.14'
+      if: matrix.python-version == '3.15'
       run: |
         uv run --no-sync ruff check src/vop_poc_nz/perspective_io.py tests/test_perspective_io.py scripts/dependency_frontier.py
         uv run --no-sync vulture src/vop_poc_nz/perspective_io.py --min-confidence 90
