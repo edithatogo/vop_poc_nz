@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github" / "workflows"
 SETUP_UV = "uses: astral-sh/setup-uv@"
-REVIEWED_UV_VERSION = 'version: "0.11.29"'
+REVIEWED_UV_VERSION = 'version: "0.14.0"'
 
 
 def _setup_uv_blocks(text: str) -> list[list[str]]:
