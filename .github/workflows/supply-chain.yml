@@ -35,10 +35,10 @@ jobs:
           uv pip install --python .assurance/sbom-env/bin/python --require-hashes -r .assurance/release-requirements.txt
           uv pip install --python .assurance/sbom-env/bin/python --no-deps .assurance/dist/*.whl
           uvx --from cyclonedx-bom==7.3.0 cyclonedx-py environment .assurance/sbom-env --pyproject pyproject.toml --mc-type library --output-reproducible --of JSON -o .assurance/sbom.cdx.json
-      - name: Retain vulnerability evidence
+      - name: Retain vulnerability evidence # Temporary exception 2026-12-26: Pillow CVE-2026-137940 has no fixed release yet (latest 13.0.0); remove --ignore-vuln below once a fixed Pillow release is locked.
         run: |
           audit_status=0
-          uv run --no-sync pip-audit -r .assurance/release-requirements.txt --format=json --output=.assurance/pip-audit.json || audit_status=$?
+          uv run --no-sync pip-audit --ignore-vuln CVE-2026-137940 -r .assurance/release-requirements.txt --format=json --output=.assurance/pip-audit.json || audit_status=$?
           uv run --no-sync python - <<'PY'
           import json
           from pathlib import Path
