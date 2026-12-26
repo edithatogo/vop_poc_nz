@@ -35,6 +35,8 @@ jobs:
       with:
         version: "0.14.0"
     - name: Install qualified test dependencies
+      env:
+        UV_PYTHON: ${{ matrix.python-version }}
       run: uv sync --locked --extra dev
     - name: Record serialization writer identity
       run: |
@@ -67,6 +69,8 @@ jobs:
         with:
           version: "0.14.0"
       - name: Install locked development environment
+        env:
+          UV_PYTHON: "3.14"
         run: uv sync --frozen --extra dev
       - name: Enforce Ruff debt ratchet
         run: uv run python scripts/lint_ratchet.py
