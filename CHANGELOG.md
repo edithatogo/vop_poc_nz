@@ -14,6 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Locked Pixi/uv task parity, BasedPyright plus `ty`, Scalene profiling,
   mutation/security/experimental evidence lanes, and SHA-pinned Actions.
 
+## [0.2.5](https://github.com/edithatogo/vop_poc_nz/compare/v0.2.4...v0.2.5) (2026-12-27)
+
+
+### Bug Fixes
+
+* **security:** remove polyfill.io and add release smoke-test permissions ([#114](https://github.com/edithatogo/vop_poc_nz/issues/114)) ([9671b56](https://github.com/edithatogo/vop_poc_nz/commit/9671b561e10db880d1429a61688d8bf9a56e8d27))
+
 ## [0.2.4](https://github.com/edithatogo/vop_poc_nz/compare/v0.2.3...v0.2.4) (2026-12-23)
 
 
