@@ -107,7 +107,7 @@ jobs:
         continue-on-error: true
         run: >-
           uv run --no-project --no-build
-          --with pyarrow==25.0.0
+          --with pyarrow==26.0.1
           --with polars==1.42.1
           python scripts/free_threaded_arrow_probe.py
       - name: Record ecosystem readiness

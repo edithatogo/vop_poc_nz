@@ -11,7 +11,7 @@ from vop_poc_nz.contract_bundle_staging import stage_contract_bundle
 
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLE = ROOT / "contracts/vop-voiage/1.0.0"
-BUNDLE_SHA256 = "f79a8d56b22736e34f10d8cb02db46239f27093fd1c366d4ca0ba2c688b60798"
+BUNDLE_SHA256 = "8bea068054b18f325471667b37556620535893d8538bfe1073b933c9ef97460f"
 SOURCE_REVISION = "b" * 40
 TAG_OID = "d" * 40
 
