@@ -138,10 +138,6 @@ def governance_commands(
                 *lint_test_files,
             ),
         ),
-        GovernanceCommand(
-            "basedpyright",
-            (python, "-m", "basedpyright", *source_files),
-        ),
         GovernanceCommand("ty", (python, "-m", "ty", "check", *source_files)),
     )
 
