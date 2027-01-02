@@ -8,7 +8,7 @@ import os
 import re
 import secrets
 import sys
-from collections.abc import Iterator, Mapping
+from collections.abc import Generator, Mapping
 from contextlib import contextmanager
 from contextvars import ContextVar
 from dataclasses import dataclass
@@ -298,7 +298,7 @@ class JsonFormatter(logging.Formatter):
 
 
 @contextmanager
-def log_context(**values: object) -> Iterator[None]:
+def log_context(**values: object) -> Generator[None]:
     """Bind serializable context to logs within the current async/task context."""
     current = _current_context()
     state = _LogContextState(
@@ -314,7 +314,7 @@ def log_context(**values: object) -> Iterator[None]:
 
 
 @contextmanager
-def analysis_log_context(context: AnalysisLogContext) -> Iterator[None]:
+def analysis_log_context(context: AnalysisLogContext) -> Generator[None]:
     """Bind trusted run/trace/backend/policy correlation for one analysis."""
     current = _current_context()
     state = _LogContextState(
