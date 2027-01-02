@@ -3,6 +3,8 @@
 [![Tests](https://github.com/edithatogo/vop_poc_nz/actions/workflows/ci.yml/badge.svg)](https://github.com/edithatogo/vop_poc_nz/actions/workflows/ci.yml)
 [![Documentation](https://github.com/edithatogo/vop_poc_nz/actions/workflows/docs.yml/badge.svg)](https://edithatogo.github.io/vop_poc_nz/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/vop_poc_nz.svg)](https://pypi.org/project/vop_poc_nz/)
+[![fair-software.eu](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B-yellow)](https://fair-software.eu)
 
 **This repository is a proof of concept and research application, not a second general-purpose health-economic library.** It demonstrates **value of perspective (VOP)** and **value of heterogeneity (VOH)**, distributional cost-effectiveness and uncertainty in health-economic decisions using Aotearoa New Zealand case studies and explicit illustrative examples. It owns case construction, evidence, interpretation and teaching. Reusable operational methods belong in [Voiage](https://github.com/edithatogo/voiage) after independent verification and qualified consumer migration.
 
