@@ -14,6 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Locked Pixi/uv task parity, BasedPyright plus `ty`, Scalene profiling,
   mutation/security/experimental evidence lanes, and SHA-pinned Actions.
 
+## [0.2.6](https://github.com/edithatogo/vop_poc_nz/compare/v0.2.5...v0.2.6) (2027-01-02)
+
+
+### CI/CD
+
+* bump the uv group across 1 directory with 2 updates ([#118](https://github.com/edithatogo/vop_poc_nz/issues/118)) ([a8f5568](https://github.com/edithatogo/vop_poc_nz/commit/a8f55682e8594ec417779f6ab28f6494db74657f))
+
 ## [0.2.5](https://github.com/edithatogo/vop_poc_nz/compare/v0.2.4...v0.2.5) (2026-12-27)
 
 
