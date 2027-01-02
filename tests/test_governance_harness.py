@@ -68,7 +68,6 @@ def test_harness_commands_are_strict_focused_and_private_safe() -> None:
         "import_boundary",
         "ruff",
         "ruff_format",
-        "basedpyright",
         "ty",
     ]
     assert "tests/test_concerns.py" in rendered
