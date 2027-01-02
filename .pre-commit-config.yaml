@@ -1,31 +1,21 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.8
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339 # v0.17.8
     hooks:
-      - id: ruff
-        args: ["check", "src", "tests"]
+      - id: ruff-check
+        args: ["src", "tests"]
       - id: ruff-format
         args: ["src", "tests"]
-
-  - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.5.0
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 9c045ec19dc98040ec6b39dc18b1939e9640187a # 0.14.0
     hooks:
-      - id: mypy
-        language: python
-        args: ["src"]
-        additional_dependencies: ["pydantic==2.14.4", "pandas==3.1.2", "numpy==2.5.5"]
-
-  - repo: https://github.com/RobertCraigie/pyright-python
-    rev: v1.1.414
-    hooks:
-      - id: pyright
-        additional_dependencies: []
+      - id: uv-lock
 
   - repo: local
     hooks:
-      - id: pyright
-        name: pyright
-        entry: pyright
+      - id: ty
+        name: ty
+        entry: uv run ty check src/vop_poc_nz
         language: system
         types: [python]
       - id: pytest-collect
